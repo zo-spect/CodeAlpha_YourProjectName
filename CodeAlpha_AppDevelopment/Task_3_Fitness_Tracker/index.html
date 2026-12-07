@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Fitness Tracker</h1>
+            <p>Track your daily fitness goals</p>
+        </header>
+
+        <section class="dashboard">
+            <div class="card">
+                <h3>Steps</h3>
+                <p id="steps">0</p>
+                <span>Daily Goal: 10000</span>
+            </div>
+
+            <div class="card">
+                <h3>Calories Burned</h3>
+                <p id="calories">0</p>
+                <span>kcal</span>
+            </div>
+
+            <div class="card">
+                <h3>Workout Time</h3>
+                <p id="workoutTime">0</p>
+                <span>Minutes</span>
+            </div>
+        </section>
+
+        <section class="activity">
+            <h2>Add Your Activity</h2>
+
+            <label for="activityType">Activity</label>
+            <select id="activityType">
+                <option value="Walking">Walking</option>
+                <option value="Running">Running</option>
+                <option value="Cycling">Cycling</option>
+                <option value="Workout">Workout</option>
+            </select>
+
+            <label for="duration">Duration (minutes)</label>
+            <input type="number" id="duration" min="1" placeholder="Enter duration">
+
+            <label for="stepCount">Steps</label>
+            <input type="number" id="stepCount" min="0" placeholder="Enter steps">
+
+            <button id="addActivityBtn">Add Activity</button>
+        </section>
+
+        <section class="history">
+            <h2>Activity History</h2>
+            <ul id="activityList">
+                <li>No activities added yet.</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
